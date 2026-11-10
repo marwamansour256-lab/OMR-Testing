@@ -1,0 +1,8 @@
+staff_dataset/validation/00080_R_s04.png,staff_dataset/validation/00080_R_s04.tokens
+staff_dataset/validation/00080_R_s01.png,staff_dataset/validation/00080_R_s01.tokens
+staff_dataset/validation/00047_R_s07.png,staff_dataset/validation/00047_R_s07.tokens
+staff_dataset/validation/00047_R_s06.png,staff_dataset/validation/00047_R_s06.tokens
+staff_dataset/validation/00047_R_s04.png,staff_dataset/validation/00047_R_s04.tokens
+staff_dataset/validation/00026_R_s10.png,staff_dataset/validation/00026_R_s10.tokens
+staff_dataset/validation/00026_R_s09.png,staff_dataset/validation/00026_R_s09.tokens
+staff_dataset/validation/00080_R_s03.png,staff_dataset/validation/00080_R_s03.tokens

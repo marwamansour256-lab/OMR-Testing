@@ -1,0 +1,5 @@
+staff_dataset/train/00023_L_s05.png,staff_dataset/train/00023_L_s05.tokens
+staff_dataset/train/00025_L_s07.png,staff_dataset/train/00025_L_s07.tokens
+staff_dataset/train/00025_R_s02.png,staff_dataset/train/00025_R_s02.tokens
+staff_dataset/train/00043_R_s11.png,staff_dataset/train/00043_R_s11.tokens
+staff_dataset/train/00036_R_s11.png,staff_dataset/train/00036_R_s11.tokens

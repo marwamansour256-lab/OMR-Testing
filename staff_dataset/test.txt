@@ -1,0 +1,10 @@
+staff_dataset/test/00073_R_s06.png,staff_dataset/test/00073_R_s06.tokens
+staff_dataset/test/00017_R_s10.png,staff_dataset/test/00017_R_s10.tokens
+staff_dataset/test/00019_R_s08.png,staff_dataset/test/00019_R_s08.tokens
+staff_dataset/test/00019_R_s06.png,staff_dataset/test/00019_R_s06.tokens
+staff_dataset/test/00012_R_s10.png,staff_dataset/test/00012_R_s10.tokens
+staff_dataset/test/00012_R_s09.png,staff_dataset/test/00012_R_s09.tokens
+staff_dataset/test/00019_R_s01.png,staff_dataset/test/00019_R_s01.tokens
+staff_dataset/test/00019_R_s04.png,staff_dataset/test/00019_R_s04.tokens
+staff_dataset/test/00019_R_s12.png,staff_dataset/test/00019_R_s12.tokens
+staff_dataset/test/00012_R_s03.png,staff_dataset/test/00012_R_s03.tokens

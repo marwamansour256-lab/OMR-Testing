@@ -1,0 +1,44 @@
+.venv/
+__pycache__/
+*.pyc
+dataset/
+
+# Scans are too large for Git; see raw_scans/README.md for where they live.
+raw_scans/*
+!raw_scans/README.md
+pages/
+input_xml/
+homr_runs/
+build.log
+augment.log
+predictions/
+predictions_run.log
+input_xml_arabic/
+dataset_arabic/
+build_arabic.log
+check_sample_*/
+predictions_arabic/
+predictions_arabic_run.log
+evaluation/
+
+# homr source code (separate git repo, cloned from github.com/liebharc/homr at v0.7.0)
+homr_source/
+
+# Local credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+.aws/
+.codex/
+.agents/
+
+# Model weights, training checkpoints, and generated logs
+*.pth
+*.pt
+*.safetensors
+*.log
+experiments/**/run/checkpoints/
+experiments/**/run/logs/
+
+# Temporary renderer work; keep the small staff dataset itself
+staff_dataset/_render/

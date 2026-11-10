@@ -1,0 +1,5 @@
+Pillow>=10.4,<13
+numpy>=1.26,<3
+music21>=9.1,<11
+homr>=0.7,<0.8
+# NVIDIA GPU (optional): pip uninstall -y onnxruntime && pip install "onnxruntime-gpu[cuda,cudnn]>=1.24.1,<2"

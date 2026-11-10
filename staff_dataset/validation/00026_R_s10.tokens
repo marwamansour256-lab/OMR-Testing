@@ -1,0 +1,17 @@
+clef_G2 _ _ _ _ upper
+keySignature_-2 . . . . .
+timeSignature/4 . . . . .
+note_4 E4 b _ _ upper
+note_16 D4 _ _ _ upper
+note_16 C4 _ _ _ upper
+note_4 D4 _ _ _ upper
+note_8. B3 _ _ _ upper
+note_16 D4 _ _ _ upper
+note_16 C4 _ _ _ upper
+note_16 C5 h# _ _ upper
+note_16 B4 b _ _ upper
+note_16 A4 _ _ _ upper
+repeatEnd . . . . .
+note_4 C4 _ _ _ upper
+rest_8 _ _ fermata _ upper
+bolddoublebarline . . . . .
