@@ -1,0 +1,20 @@
+{
+  "train": {
+    "images": 4387,
+    "source_staff_families": 1268,
+    "source_page_sides": 109,
+    "generated_variants": 3069
+  },
+  "validation": {
+    "images": 718,
+    "source_staff_families": 270,
+    "source_page_sides": 23,
+    "generated_variants": 435
+  },
+  "test": {
+    "images": 1144,
+    "source_staff_families": 275,
+    "source_page_sides": 24,
+    "generated_variants": 852
+  }
+}

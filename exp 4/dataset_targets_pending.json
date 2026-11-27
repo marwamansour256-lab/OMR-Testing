@@ -1,0 +1,35 @@
+{
+  "existing_image_counts": {
+    "train": {
+      "images": 1318,
+      "half_flat_note_images": 266,
+      "half_sharp_note_images": 833,
+      "half_flat_key_images": 281,
+      "half_sharp_key_images": 50,
+      "both_key_types": 0
+    },
+    "validation": {
+      "images": 283,
+      "half_flat_note_images": 47,
+      "half_sharp_note_images": 185,
+      "half_flat_key_images": 52,
+      "half_sharp_key_images": 13,
+      "both_key_types": 0
+    },
+    "test": {
+      "images": 292,
+      "half_flat_note_images": 116,
+      "half_sharp_note_images": 179,
+      "half_flat_key_images": 131,
+      "half_sharp_key_images": 17,
+      "both_key_types": 0
+    }
+  },
+  "requested_total_images": 3500,
+  "requested_train_images_per_category": 1700,
+  "requested_test_images_per_category": 500,
+  "minimum_total_if_all_existing_images_retained_and_no_deliberate_mixed_key_staves": 5814,
+  "resolution": "User authorised a larger total while retaining at least 1700 training and 500 test images per category. Validation target is 250 images per category.",
+  "resolved": true,
+  "final_total_images": 6249
+}

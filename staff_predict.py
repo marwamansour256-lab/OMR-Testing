@@ -60,13 +60,27 @@ def main(argv=None) -> int:
     device = next(model.parameters()).device
     staffs, totals = [], Counter()
     confusion = Counter()
-    for line in args.index.read_text(encoding='utf-8').splitlines():
+    index_lines = args.index.read_text(encoding='utf-8').splitlines()
+    for item_number, line in enumerate(index_lines, 1):
         image, tokens = line.strip().split(',')
         img = add_image_into_tr_omr_canvas(read_image_to_ndarray(image))
         x = pad_to_3_dims(ndarray_to_tensor(prepare_for_tensor(img))).unsqueeze(0).to(device)
         with torch.no_grad():
             predicted = model.generate(x)
         ref, pred = notes(read_tokens(tokens)), notes(predicted)
+        ref_keys = [s.rhythm for s in read_tokens(tokens) if s.rhythm.startswith('keySignature')]
+        pred_keys = [s.rhythm for s in predicted if s.rhythm.startswith('keySignature')]
+        predicted_key_symbols = [s for s in predicted if s.rhythm.startswith('keySignature')]
+        totals['key_staffs'] += 1
+        totals['key_exact'] += ref_keys == pred_keys
+        micro_key = any(not k.split('_')[1].lstrip('-').isdigit() for k in ref_keys)
+        if micro_key:
+            totals['micro_key_staffs'] += 1
+            totals['micro_key_exact'] += ref_keys == pred_keys
+        for marker, prefix in [('hb', 'half_flat_key'), ('h#', 'half_sharp_key')]:
+            if any(marker in k for k in ref_keys):
+                totals[prefix + '_staffs'] += 1
+                totals[prefix + '_exact'] += ref_keys == pred_keys
         c = compare(ref, pred)
         stats = Counter(ref_notes=len(ref), pred_notes=len(pred), complete=c['complete'])
         for r, p, _ in c['pairs']:
@@ -80,14 +94,29 @@ def main(argv=None) -> int:
             stats[f'{t}_pred'] = sum(1 for n in pred if n[2] == t)
         totals.update(stats)
         staffs.append({'image': image, 'tokens': tokens, **stats,
+                       'reference_key_signatures': ref_keys, 'predicted_key_signatures': pred_keys,
+                       'predicted_key_symbols': [str(s) for s in predicted_key_symbols],
+                       'predicted_key_symbols_valid': all(s.is_valid() for s in predicted_key_symbols),
+                       'key_signature_exact': ref_keys == pred_keys,
                        'reference': [' '.join(n) for n in ref], 'predicted': [' '.join(n) for n in pred],
                        'accidental_pairs': [f'{p[2]}: {p[0] or "-"} -> {p[1] or "-"}' for p in c['pairs'] if p[0] != p[1]]})
+        if item_number % 50 == 0 or item_number == len(index_lines):
+            print(f'Evaluated {item_number}/{len(index_lines)} staff images', file=sys.stderr, flush=True)
 
     def ratio(a, b):
         return round(a / b, 4) if b else None
     summary = {'label': args.label, 'checkpoint': config.filepaths.checkpoint, 'index': str(args.index), 'staffs': len(staffs),
                'complete_note_recall': ratio(totals['complete'], totals['ref_notes']),
                'complete_note_precision': ratio(totals['complete'], totals['pred_notes'])}
+    summary['key_signatures'] = {'staffs': totals['key_staffs'], 'exact': totals['key_exact'],
+                                'accuracy': ratio(totals['key_exact'], totals['key_staffs']),
+                                'microtonal_staffs': totals['micro_key_staffs'],
+                                'microtonal_exact': totals['micro_key_exact'],
+                                'microtonal_accuracy': ratio(totals['micro_key_exact'], totals['micro_key_staffs'])}
+    for prefix in ('half_flat_key', 'half_sharp_key'):
+        summary['key_signatures'][prefix] = {'staffs': totals[prefix + '_staffs'],
+                                            'exact': totals[prefix + '_exact'],
+                                            'accuracy': ratio(totals[prefix + '_exact'], totals[prefix + '_staffs'])}
     for t in NEW:
         summary[t] = {'reference_notes': totals[f'{t}_ref'], 'predicted_notes': totals[f'{t}_pred'],
                       'correct': totals[f'{t}_tp'],
@@ -96,7 +125,8 @@ def main(argv=None) -> int:
     summary['accidental_confusion'] = {f'{r or "-"} -> {p or "-"}': n for (r, p), n in sorted(confusion.items()) if r != p}
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.with_suffix('.json').write_text(json.dumps({'summary': summary, 'staffs': staffs}, indent=1))
-    fields = ['image', 'ref_notes', 'pred_notes', 'complete', 'hb_ref', 'hb_tp', 'hb_fp', 'h#_ref', 'h#_tp', 'h#_fp']
+    fields = ['image', 'ref_notes', 'pred_notes', 'complete', 'hb_ref', 'hb_tp', 'hb_fp', 'h#_ref', 'h#_tp', 'h#_fp',
+              'reference_key_signatures', 'predicted_key_signatures', 'key_signature_exact']
     with args.out.with_suffix('.csv').open('w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=fields, extrasaction='ignore'); w.writeheader()
         for s in staffs:

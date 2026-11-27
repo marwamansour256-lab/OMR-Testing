@@ -42,3 +42,14 @@ experiments/**/run/logs/
 
 # Temporary renderer work; keep the small staff dataset itself
 staff_dataset/_render/
+# Large generated staff datasets stay local, like the full-page dataset.
+staff_dataset_large/
+staff_dataset_arabic_large/
+staff_dataset_arabic_large_2/
+exp 3/run/checkpoints/
+exp 3/run/logs/
+staff_dataset_arabic_large_3/
+exp 4/run/checkpoints/
+exp 4/run/logs/
+experiment 2/run/checkpoints/
+experiment 2/run/logs/

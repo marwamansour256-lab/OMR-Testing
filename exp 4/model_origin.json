@@ -1,0 +1,7 @@
+{
+  "path": "/home/marwa/Documents/OMR-Testing/OMR-Testing/exp 3/run/best_model.pth",
+  "sha256": "ae910812d8da399e8be1a76946bba80ed7993cb4f313a41a0ddcd13e32930db5",
+  "bytes": 300040343,
+  "original_experiment_3_preserved": true,
+  "continued_training_not_original_pretraining_restart": true
+}

@@ -225,3 +225,13 @@ python -m pytest -q
 The tests cover deterministic transformations, preservation of source images/XML, multi-page grouping, missing/mutated references, failure accounting, numeric page ordering, and detection of changed microtonal pitches. MuseScore adapter tests use a test double: a real MuseScore installation was not available in the development environment. The optional Verovio rendering and generated demo were exercised separately.
 
 Requirements specify compatible ranges, while `TESTED_ENVIRONMENT.json` records the tested versions. For a frozen experiment environment, capture your own `python -m pip freeze` alongside the dataset.
+
+## Final Arabic microtonal recognition experiments
+
+Completed experiment records are in `experiment 2/`, `exp 3/` and `exp 4/`. The final report is [Experiment 4](presentation/Experiment_4_Report.pdf), with an [editable Word version](presentation/Experiment_4_Report.docx). [Full MuseScore examples](full%20example/) contain actual predicted and reference XMLs plus matching images.
+
+Experiment 4 continues the saved experiment-3 model, expands to 6,249 clean staff images and selectively updates the final active ConvNeXt block, last two transformer decoder blocks, and rhythm/accidental pathways. The fixed source split contains 4,387 training, 718 validation and 1,144 testing images. Its comparison baseline is experiment 3, despite the retained `final_test/original_model.json` filename. See `exp 4/results_summary.json` for all paired results and the report for limitations.
+
+Large image datasets and model binaries remain local. Knowledge, raw JSON/CSV results, references for illustrated examples, audits, configuration and preparation scripts are versioned. Dataset counts, ancestry and portable split lists are copied under `reproducibility/`; modified files from the ignored upstream HOMR clone are preserved in `reproducibility/homr_overrides/` with its exact upstream commit. These records do not include the original source scans or model binaries.
+
+To rebuild the final report after installing `requirements-report.txt`, run `python presentation/build_experiment_4_report.py` from the repository root. The report generator reads saved results and performs no training.

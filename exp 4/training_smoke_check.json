@@ -1,0 +1,12 @@
+{
+  "finite_loss": 3.193605422973633,
+  "nonzero_gradient_sums": {
+    "encoder.model.stages.2.blocks.8": 9365.93524980545,
+    "decoder.net.attn_layers.layers.18": 5527.052325248718,
+    "decoder.net.attn_layers.layers.23": 5329.144664764404,
+    "decoder.net.lift_emb": 595.85546875,
+    "decoder.net.rhythm_emb": 687.001708984375
+  },
+  "unused_encoder_stage_3_frozen": true,
+  "checkpoint_changed": false
+}

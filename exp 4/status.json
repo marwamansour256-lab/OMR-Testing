@@ -1,0 +1,514 @@
+{
+  "status": "complete",
+  "checkpoint_to_continue": "/home/marwa/Documents/OMR-Testing/OMR-Testing/exp 3/run/best_model.pth",
+  "training_started": true,
+  "dataset_generated": true,
+  "layer_plan": "layer_plan.json",
+  "label_audit": "source_label_audit.json",
+  "data_summary": {
+    "targets_images_per_category": {
+      "train": 1700,
+      "validation": 250,
+      "test": 500
+    },
+    "splits": {
+      "train": {
+        "images": 4387,
+        "half_flat_note_images": 3335,
+        "half_sharp_note_images": 3905,
+        "half_flat_key_images": 1700,
+        "half_sharp_key_images": 1700,
+        "half_flat_notes": 11560,
+        "half_sharp_notes": 11226,
+        "key_signature_occurrences": {
+          "keySignature_-4": 186,
+          "keySignature_-3": 246,
+          "keySignature_-2": 350,
+          "keySignature_-5": 6,
+          "keySignature_0": 67,
+          "keySignature_-1": 88,
+          "keySignature_Bhb_Eb": 189,
+          "keySignature_Bhb": 189,
+          "keySignature_-7": 3,
+          "keySignature_3": 1,
+          "keySignature_Bhb_Ehb_Ab": 189,
+          "keySignature_2": 4,
+          "keySignature_Bb_Ehb": 190,
+          "keySignature_1": 52,
+          "keySignature_Bhb_Ehb": 189,
+          "keySignature_Bb_Ehb_Ab": 189,
+          "keySignature_Ehb": 189,
+          "keySignature_Bhb_Ghb_Fhb": 189,
+          "keySignature_Ehb_Fhb": 189,
+          "keySignature_Ch#": 243,
+          "keySignature_Dh#": 243,
+          "keySignature_Eh#": 243,
+          "keySignature_Fh#": 243,
+          "keySignature_Gh#": 242,
+          "keySignature_Ah#": 243,
+          "keySignature_Bh#": 243
+        },
+        "generated_images": 3069,
+        "repaired_original_images": 83
+      },
+      "validation": {
+        "images": 718,
+        "half_flat_note_images": 482,
+        "half_sharp_note_images": 622,
+        "half_flat_key_images": 250,
+        "half_sharp_key_images": 250,
+        "half_flat_notes": 1871,
+        "half_sharp_notes": 1790,
+        "key_signature_occurrences": {
+          "keySignature_-3": 106,
+          "keySignature_-2": 49,
+          "keySignature_-1": 14,
+          "keySignature_0": 25,
+          "keySignature_2": 1,
+          "keySignature_Bhb_Ehb": 38,
+          "keySignature_1": 24,
+          "keySignature_Bb_Ehb": 27,
+          "keySignature_Ehb": 26,
+          "keySignature_Bhb": 27,
+          "keySignature_Ch#": 36,
+          "keySignature_Dh#": 36,
+          "keySignature_Eh#": 36,
+          "keySignature_Fh#": 35,
+          "keySignature_Gh#": 35,
+          "keySignature_Ah#": 36,
+          "keySignature_Bh#": 36,
+          "keySignature_Bb_Ehb_Ab": 27,
+          "keySignature_Bhb_Eb": 27,
+          "keySignature_Bhb_Ehb_Ab": 26,
+          "keySignature_Bhb_Ghb_Fhb": 26,
+          "keySignature_Ehb_Fhb": 26
+        },
+        "generated_images": 435,
+        "repaired_original_images": 22
+      },
+      "test": {
+        "images": 1144,
+        "half_flat_note_images": 968,
+        "half_sharp_note_images": 1032,
+        "half_flat_key_images": 500,
+        "half_sharp_key_images": 500,
+        "half_flat_notes": 3463,
+        "half_sharp_notes": 3153,
+        "key_signature_occurrences": {
+          "keySignature_-3": 45,
+          "keySignature_-2": 23,
+          "keySignature_0": 22,
+          "keySignature_-1": 40,
+          "keySignature_Bb_Ehb": 52,
+          "keySignature_Bhb_Ehb": 91,
+          "keySignature_Bhb_Ehb_Ab": 51,
+          "keySignature_Bhb": 52,
+          "keySignature_1": 15,
+          "keySignature_Ch#": 72,
+          "keySignature_Dh#": 71,
+          "keySignature_Eh#": 71,
+          "keySignature_Fh#": 71,
+          "keySignature_Gh#": 71,
+          "keySignature_Ah#": 72,
+          "keySignature_Bh#": 72,
+          "keySignature_Bb_Ehb_Ab": 52,
+          "keySignature_Bhb_Eb": 51,
+          "keySignature_Bhb_Ghb_Fhb": 51,
+          "keySignature_Ehb": 51,
+          "keySignature_Ehb_Fhb": 51
+        },
+        "generated_images": 852,
+        "repaired_original_images": 53
+      }
+    },
+    "original_source_splits_preserved": true,
+    "source_composition_independence_verified": false,
+    "generated_variants_are_independent_sources": false,
+    "clean_images_only": true,
+    "within_split_duplicate_originals_retained": [
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00044_R__180826d3dbb1_system_007",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00048_R__40eacd5c03fa_system_005",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00048_R__40eacd5c03fa_system_006",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00050_R__3aa1a04cf8b7_system_006",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00067_R__bff11ca4543f_system_007",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00067_R__bff11ca4543f_system_008",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_007",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_008",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_009",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_010",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_012",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00074_L__ecb91b911831_system_012",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00076_R__a13901ba225a_system_008",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00078_L__7337181d107a_system_001",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00078_R__536d5165d09c_system_009",
+        "generated": false
+      },
+      {
+        "split": "train",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00078_R__536d5165d09c_system_010",
+        "generated": false
+      },
+      {
+        "split": "test",
+        "id": "the-collection-of-classical-music-in-the-arab-world-00092_R__b22850d4c68c_system_008",
+        "generated": false
+      }
+    ],
+    "source_page_overlap": 0,
+    "total_images": 6249,
+    "cross_split_identical_images": 0
+  },
+  "dataset_targets_resolved": true,
+  "dataset": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_3",
+  "selection_baseline": {
+    "label": "exp3 checkpoint: validation selection baseline",
+    "checkpoint": "/home/marwa/Documents/OMR-Testing/OMR-Testing/exp 3/run/best_model.pth",
+    "index": "/home/marwa/Documents/OMR-Testing/OMR-Testing/exp 4/validation_selection.txt",
+    "staffs": 240,
+    "complete_note_recall": 0.8212054965646471,
+    "complete_note_precision": 0.8215903765036713,
+    "ordinary_complete_note_recall": 0.9173619388160509,
+    "key_signatures": {
+      "staffs": 240,
+      "exact": 112,
+      "accuracy": 0.4666666666666667,
+      "microtonal_staffs": 192,
+      "microtonal_exact": 64,
+      "microtonal_accuracy": 0.3333333333333333,
+      "per_type": {
+        "keySignature_Ah#": {
+          "staffs": 12,
+          "exact": 12,
+          "accuracy": 1.0
+        },
+        "keySignature_Bb_Ehb": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Bb_Ehb_Ab": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Bh#": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Bhb": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Bhb_Eb": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Bhb_Ehb": {
+          "staffs": 12,
+          "exact": 8,
+          "accuracy": 0.6666666666666666
+        },
+        "keySignature_Bhb_Ehb_Ab": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Bhb_Ghb_Fhb": {
+          "staffs": 12,
+          "exact": 11,
+          "accuracy": 0.9166666666666666
+        },
+        "keySignature_Ch#": {
+          "staffs": 12,
+          "exact": 12,
+          "accuracy": 1.0
+        },
+        "keySignature_Dh#": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Eh#": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Ehb": {
+          "staffs": 12,
+          "exact": 12,
+          "accuracy": 1.0
+        },
+        "keySignature_Ehb_Fhb": {
+          "staffs": 12,
+          "exact": 9,
+          "accuracy": 0.75
+        },
+        "keySignature_Fh#": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        },
+        "keySignature_Gh#": {
+          "staffs": 12,
+          "exact": 0,
+          "accuracy": 0.0
+        }
+      },
+      "microtonal_macro_accuracy": 0.3333333333333333,
+      "half_flat_key": {
+        "staffs": 108,
+        "exact": 40,
+        "accuracy": 0.37037037037037035
+      },
+      "half_sharp_key": {
+        "staffs": 84,
+        "exact": 24,
+        "accuracy": 0.2857142857142857
+      }
+    },
+    "hb": {
+      "reference_notes": 789,
+      "predicted_notes": 156,
+      "correct": 76,
+      "recall": 0.09632446134347275,
+      "precision": 0.48717948717948717,
+      "f1": 0.16084656084656085
+    },
+    "h#": {
+      "reference_notes": 581,
+      "predicted_notes": 769,
+      "correct": 563,
+      "recall": 0.9690189328743546,
+      "precision": 0.7321196358907672,
+      "f1": 0.834074074074074
+    },
+    "accidental_confusion": {
+      "# -> _": 10,
+      "# -> b": 5,
+      "# -> h#": 194,
+      "# -> hb": 10,
+      "_ -> #": 42,
+      "_ -> b": 23,
+      "_ -> h#": 10,
+      "_ -> hb": 67,
+      "b -> #": 1,
+      "b -> _": 10,
+      "b -> hb": 3,
+      "h# -> #": 13,
+      "h# -> _": 2,
+      "hb -> #": 2,
+      "hb -> _": 209,
+      "hb -> b": 500
+    },
+    "balanced_selection_score": 0.5373648662046537
+  },
+  "epoch": 24.0,
+  "step": 26328,
+  "best_validation_score": 0.9900430552577042,
+  "selected_checkpoint": {
+    "epoch": 19.0,
+    "step": 20843,
+    "selection_score": 0.9900430552577042,
+    "source": "continued training",
+    "summary": {
+      "label": "validation selection epoch 19.00",
+      "checkpoint": "/home/marwa/Documents/OMR-Testing/OMR-Testing/exp 4/run/best_model.pth",
+      "index": "/home/marwa/Documents/OMR-Testing/OMR-Testing/exp 4/validation_selection.txt",
+      "staffs": 240,
+      "complete_note_recall": 0.9909431605246721,
+      "complete_note_precision": 0.9915625,
+      "ordinary_complete_note_recall": 0.9920540325784665,
+      "key_signatures": {
+        "staffs": 240,
+        "exact": 236,
+        "accuracy": 0.9833333333333333,
+        "microtonal_staffs": 192,
+        "microtonal_exact": 190,
+        "microtonal_accuracy": 0.9895833333333334,
+        "per_type": {
+          "keySignature_Ah#": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bb_Ehb": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bb_Ehb_Ab": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bh#": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bhb": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bhb_Eb": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bhb_Ehb": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bhb_Ehb_Ab": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Bhb_Ghb_Fhb": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Ch#": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Dh#": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Eh#": {
+            "staffs": 12,
+            "exact": 11,
+            "accuracy": 0.9166666666666666
+          },
+          "keySignature_Ehb": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Ehb_Fhb": {
+            "staffs": 12,
+            "exact": 11,
+            "accuracy": 0.9166666666666666
+          },
+          "keySignature_Fh#": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          },
+          "keySignature_Gh#": {
+            "staffs": 12,
+            "exact": 12,
+            "accuracy": 1.0
+          }
+        },
+        "microtonal_macro_accuracy": 0.9895833333333334,
+        "half_flat_key": {
+          "staffs": 108,
+          "exact": 107,
+          "accuracy": 0.9907407407407407
+        },
+        "half_sharp_key": {
+          "staffs": 84,
+          "exact": 83,
+          "accuracy": 0.9880952380952381
+        }
+      },
+      "hb": {
+        "reference_notes": 789,
+        "predicted_notes": 784,
+        "correct": 780,
+        "recall": 0.9885931558935361,
+        "precision": 0.9948979591836735,
+        "f1": 0.9917355371900828
+      },
+      "h#": {
+        "reference_notes": 581,
+        "predicted_notes": 577,
+        "correct": 572,
+        "recall": 0.9845094664371773,
+        "precision": 0.9913344887348353,
+        "f1": 0.9879101899827288
+      },
+      "accidental_confusion": {
+        "# -> _": 1,
+        "# -> h#": 4,
+        "_ -> #": 1,
+        "_ -> b": 1,
+        "_ -> hb": 2,
+        "h# -> #": 7,
+        "hb -> _": 5,
+        "hb -> b": 3
+      },
+      "balanced_selection_score": 0.9900430552577042
+    }
+  },
+  "current_evaluation": null,
+  "results_summary": "results_summary.json"
+}

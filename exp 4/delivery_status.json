@@ -1,0 +1,16 @@
+{
+  "all_six_result_pairs_validated": true,
+  "split_images": {
+    "train": 4387,
+    "validation": 718,
+    "test": 1144
+  },
+  "paired_references_identical": true,
+  "original_checkpoint_preserved": true,
+  "selected_checkpoint_epoch": 19.0,
+  "checkpoint_sha256": "20cfc8d0186b5f4c382d508c62c46bf1107c72781c28d568b7a0a8be777f6432",
+  "full_xml_examples_match_final_checkpoint": true,
+  "report_pdf": "presentation/Experiment_4_Report.pdf",
+  "report_docx": "presentation/Experiment_4_Report.docx",
+  "publication_receipt": "The verified GitHub commit is recorded locally in .git/omr_publication_receipt.json after publication"
+}

@@ -1,0 +1,43 @@
+{
+  "upstream": "https://github.com/liebharc/homr",
+  "commit": "8b5dcf7d7bdd1a47911dc0c661c573b957271eab",
+  "tag": "v0.7.0",
+  "override_files": [
+    {
+      "path": "homr/microtonal_keys.py",
+      "sha256": "d107fa687e4b12d5f3fd8f268246c147e258bd633bbbdf3d0aabfb615c24360a"
+    },
+    {
+      "path": "homr/music_xml_generator.py",
+      "sha256": "e869378f7b0b0bec94531b9ec92938fa2252c84fb4a85cff0b3f5227bb8ea5f9"
+    },
+    {
+      "path": "homr/transformer/vocabulary.py",
+      "sha256": "b041df99fae33eb5734b10fca88881636f399126387894ae745f988aa25683ef"
+    },
+    {
+      "path": "tests/test_arabic_accidentals.py",
+      "sha256": "46bef80b2f38a49683d90d8d7bd3372c8ee8075af48eb9f3a0cb44752076ff2f"
+    },
+    {
+      "path": "tests/test_microtonal_key_integration.py",
+      "sha256": "f2451750c261b392d5ea7988bcc4d44fc8305f80f209e56a3711a49e1c722c3d"
+    },
+    {
+      "path": "tests/test_microtonal_key_vocabulary.py",
+      "sha256": "c97632e75ef97ad46b217c8daa4c22f0e997d73af5496781fd31d096b5280019"
+    },
+    {
+      "path": "training/architecture/transformer/tromr_arch.py",
+      "sha256": "03cfe4a0352ae0e7b87301a1b9da296ad9c158e8a91d55b6ecb9a3436ad4cac5"
+    },
+    {
+      "path": "training/omr_datasets/music_xml_parser.py",
+      "sha256": "0b05b20a62b1ecb7c824f4cae893a552503f4622b8ab4507e091f1198d8768d7"
+    },
+    {
+      "path": "training/transformer/train.py",
+      "sha256": "edfeaf7eec8a125c1d91719d8c916d5b3be62fc0d0b5cbe994874cbb46860eb4"
+    }
+  ]
+}

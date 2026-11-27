@@ -1,0 +1,12 @@
+clef_G2 _ _ _ _ upper
+keySignature_Ch# . . . . .
+note_16 G4 # _ _ upper
+note_16 F4 h# _ _ upper
+note_16 G4 hb _ _ upper
+note_16 A4 _ _ _ upper
+note_16 C5 h# _ _ upper
+note_16 F4 b _ _ upper
+note_16. E4 _ _ _ upper
+note_32 D4 _ _ _ upper
+note_4 C4 h# _ _ upper
+doublebarline . . . . .

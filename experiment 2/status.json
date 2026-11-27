@@ -1,0 +1,27 @@
+{
+  "status": "complete",
+  "training_started": true,
+  "full_page_dataset": {
+    "scores": 164,
+    "clean_page_images": 302,
+    "half_flat_notes": 2164,
+    "half_sharp_notes": 2164
+  },
+  "clean_staff_systems": {
+    "total": 1943,
+    "usable_after_current_checks": 1372,
+    "excluded": 571,
+    "microtonal_pitch_and_class_sequence_checks_passed": 1372
+  },
+  "remaining": [],
+  "limitations": [
+    "The generated labels are not independently verified.",
+    "Existing staff checks do not establish full musical fidelity."
+  ],
+  "training_dataset": {
+    "split_summary": "staff_dataset_arabic_large/split_summary.json",
+    "half_flat_key_signatures_included": false,
+    "distorted_dataset_variants_included": false
+  },
+  "evaluation_in_progress": null
+}

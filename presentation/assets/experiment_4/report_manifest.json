@@ -1,0 +1,92 @@
+{
+  "selected_epoch": 19.0,
+  "sections": 26,
+  "figures": [
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/architecture.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/validation_selection.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_comparison.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/full example/half_flat_reference_image.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/full example/half_flat_model_musescore.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/full example/half_flat_reference_musescore.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/full example/half_sharp_reference_image.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/full example/half_sharp_model_musescore.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/full example/half_sharp_reference_musescore.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_notes_1.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_notes_2.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_notes_3.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_notes_4.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_notes_1.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_notes_2.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_notes_3.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_notes_4.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_keys_1.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_keys_2.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_keys_3.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_flat_keys_4.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_keys_1.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_keys_2.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_keys_3.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_half_sharp_keys_4.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_key_failure_1.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_key_failure_2.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_4/test_key_failure_3.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bhb_Ehb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bb_Ehb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bhb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bhb_Eb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Ehb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bb_Ehb_Ab.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Ehb_Fhb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bhb_Ehb_Ab.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bhb_Ghb_Fhb.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Chsharp.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Dhsharp.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Ehsharp.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Fhsharp.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Ghsharp.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Ahsharp.png",
+    "/home/marwa/Documents/OMR-Testing/OMR-Testing/presentation/assets/experiment_3/key_Bhsharp.png"
+  ],
+  "sources": [
+    [
+      "exp 4/results_summary.json",
+      "Paired train, validation and test metrics, configuration context and selected epoch."
+    ],
+    [
+      "staff_dataset_arabic_large_3/summary.json; source_diversity.json",
+      "Verified clean dataset counts, source-family counts and split provenance; copies retained under presentation/assets/experiment_4."
+    ],
+    [
+      "exp 4/run/settings.json; selection_history.json; selected_checkpoint.json",
+      "Optimisation settings, complete validation-selection history and chosen checkpoint."
+    ],
+    [
+      "exp 4/final_test/source_vs_generated.json; duration_audit.json; key_signature_audit.json",
+      "Subgroup, duration and exact-key analyses."
+    ],
+    [
+      "reproducibility/homr_overrides/; final_training_support.py",
+      "Actual network implementation, key vocabulary/parser/export changes and selective trainability."
+    ],
+    [
+      "exp 4/weight_update_audit.json; training_smoke_check.json; evaluation_parity_check.json",
+      "Weight-change, gradient and serial/parallel decoding checks."
+    ],
+    [
+      "presentation/Experiment_2_Report.pdf; experiment 2/final_test/",
+      "Earlier note-only experiment and saved test evidence."
+    ],
+    [
+      "presentation/Experiment_3_Report.pdf; exp 3/final_test/",
+      "Earlier key-signature extension and saved test evidence."
+    ],
+    [
+      "full example/; presentation/assets/experiment_4/test_example_manifest.json",
+      "Actual predicted/reference XMLs, MuseScore images, source examples and selected-note positions."
+    ],
+    [
+      "presentation/Dataset_Notes_For_Later.md; prepare_final_staff_dataset.py",
+      "Accumulated project decisions, historical counts, dataset-generation and verification procedure."
+    ]
+  ]
+}

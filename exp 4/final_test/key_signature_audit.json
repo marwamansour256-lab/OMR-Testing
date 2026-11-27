@@ -1,0 +1,205 @@
+{
+  "definition": "Exact equality of complete key-signature sequences per staff",
+  "baseline": {
+    "staffs": 1144,
+    "exact": 449,
+    "accuracy": 0.3924825174825175,
+    "microtonal_staffs": 1000,
+    "microtonal_exact": 305,
+    "microtonal_accuracy": 0.305,
+    "per_type": {
+      "keySignature_Ah#": {
+        "staffs": 72,
+        "exact": 60,
+        "accuracy": 0.8333333333333334
+      },
+      "keySignature_Bb_Ehb": {
+        "staffs": 52,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Bb_Ehb_Ab": {
+        "staffs": 52,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Bh#": {
+        "staffs": 72,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Bhb": {
+        "staffs": 52,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Bhb_Eb": {
+        "staffs": 51,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Bhb_Ehb": {
+        "staffs": 90,
+        "exact": 59,
+        "accuracy": 0.6555555555555556
+      },
+      "keySignature_Bhb_Ehb_Ab": {
+        "staffs": 51,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Bhb_Ghb_Fhb": {
+        "staffs": 51,
+        "exact": 38,
+        "accuracy": 0.7450980392156863
+      },
+      "keySignature_Ch#": {
+        "staffs": 72,
+        "exact": 67,
+        "accuracy": 0.9305555555555556
+      },
+      "keySignature_Dh#": {
+        "staffs": 71,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Eh#": {
+        "staffs": 71,
+        "exact": 1,
+        "accuracy": 0.014084507042253521
+      },
+      "keySignature_Ehb": {
+        "staffs": 51,
+        "exact": 34,
+        "accuracy": 0.6666666666666666
+      },
+      "keySignature_Ehb_Fhb": {
+        "staffs": 51,
+        "exact": 46,
+        "accuracy": 0.9019607843137255
+      },
+      "keySignature_Fh#": {
+        "staffs": 71,
+        "exact": 0,
+        "accuracy": 0.0
+      },
+      "keySignature_Gh#": {
+        "staffs": 71,
+        "exact": 0,
+        "accuracy": 0.0
+      }
+    },
+    "microtonal_macro_accuracy": 0.2967034026051735,
+    "half_flat_key": {
+      "staffs": 500,
+      "exact": 177,
+      "accuracy": 0.354
+    },
+    "half_sharp_key": {
+      "staffs": 500,
+      "exact": 128,
+      "accuracy": 0.256
+    }
+  },
+  "trained": {
+    "staffs": 1144,
+    "exact": 1074,
+    "accuracy": 0.9388111888111889,
+    "microtonal_staffs": 1000,
+    "microtonal_exact": 961,
+    "microtonal_accuracy": 0.961,
+    "per_type": {
+      "keySignature_Ah#": {
+        "staffs": 72,
+        "exact": 71,
+        "accuracy": 0.9861111111111112
+      },
+      "keySignature_Bb_Ehb": {
+        "staffs": 52,
+        "exact": 50,
+        "accuracy": 0.9615384615384616
+      },
+      "keySignature_Bb_Ehb_Ab": {
+        "staffs": 52,
+        "exact": 52,
+        "accuracy": 1.0
+      },
+      "keySignature_Bh#": {
+        "staffs": 72,
+        "exact": 68,
+        "accuracy": 0.9444444444444444
+      },
+      "keySignature_Bhb": {
+        "staffs": 52,
+        "exact": 52,
+        "accuracy": 1.0
+      },
+      "keySignature_Bhb_Eb": {
+        "staffs": 51,
+        "exact": 50,
+        "accuracy": 0.9803921568627451
+      },
+      "keySignature_Bhb_Ehb": {
+        "staffs": 90,
+        "exact": 85,
+        "accuracy": 0.9444444444444444
+      },
+      "keySignature_Bhb_Ehb_Ab": {
+        "staffs": 51,
+        "exact": 44,
+        "accuracy": 0.8627450980392157
+      },
+      "keySignature_Bhb_Ghb_Fhb": {
+        "staffs": 51,
+        "exact": 51,
+        "accuracy": 1.0
+      },
+      "keySignature_Ch#": {
+        "staffs": 72,
+        "exact": 72,
+        "accuracy": 1.0
+      },
+      "keySignature_Dh#": {
+        "staffs": 71,
+        "exact": 68,
+        "accuracy": 0.9577464788732394
+      },
+      "keySignature_Eh#": {
+        "staffs": 71,
+        "exact": 63,
+        "accuracy": 0.8873239436619719
+      },
+      "keySignature_Ehb": {
+        "staffs": 51,
+        "exact": 51,
+        "accuracy": 1.0
+      },
+      "keySignature_Ehb_Fhb": {
+        "staffs": 51,
+        "exact": 49,
+        "accuracy": 0.9607843137254902
+      },
+      "keySignature_Fh#": {
+        "staffs": 71,
+        "exact": 67,
+        "accuracy": 0.9436619718309859
+      },
+      "keySignature_Gh#": {
+        "staffs": 71,
+        "exact": 69,
+        "accuracy": 0.971830985915493
+      }
+    },
+    "microtonal_macro_accuracy": 0.9625639631529752,
+    "half_flat_key": {
+      "staffs": 500,
+      "exact": 483,
+      "accuracy": 0.966
+    },
+    "half_sharp_key": {
+      "staffs": 500,
+      "exact": 478,
+      "accuracy": 0.956
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "images": 4,
+  "serial_and_parallel_predictions_identical": true,
+  "serial_and_parallel_all_metrics_identical": true,
+  "decoding": "Unchanged single-image greedy decoding; parallel independent model instances only."
+}

@@ -1,0 +1,923 @@
+{
+  "summary": {
+    "sample_staffs": 71,
+    "token_roundtrip_failures": 0,
+    "key_context_note_checks": 1256,
+    "key_context_flags": 55,
+    "method": "At most two images per available microtonal key type and split; regenerate tokens from XML, then independently compare pitch alterations against key context and explicit within-measure accidentals. Tied continuations skipped. Context flags require review and can reflect courtesy/implicit cancellation or multi-voice conventions. This is not independent human ground truth."
+  },
+  "staffs": [
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_L__1fc4515acc66_system_013_key_Ahalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_L__1fc4515acc66_system_013_key_Ahalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 11,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_L__1fc4515acc66_system_012_key_Ahalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_L__1fc4515acc66_system_012_key_Ahalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 16,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00041_R__b4e69628c601_system_002.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00041_R__b4e69628c601_system_002.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00041_R__b4e69628c601_system_001.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00041_R__b4e69628c601_system_001.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 17,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00038_L__7951539ad809_system_011_key_Bhalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00038_L__7951539ad809_system_011_key_Bhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 22,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00091_L__51dc7bf1cb24_system_009.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00091_L__51dc7bf1cb24_system_009.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 18,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00091_L__51dc7bf1cb24_system_008.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00091_L__51dc7bf1cb24_system_008.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 19,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00065_R__3cae3e469d6d_system_011.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00065_R__3cae3e469d6d_system_011.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 15,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00090_R__91f942401b4c_system_011.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00090_R__91f942401b4c_system_011.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 24,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00062_L__28c489905045_system_006.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00062_L__28c489905045_system_006.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 21,
+      "issues": [
+        {
+          "measure": "2",
+          "pitch": "B4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00064_L__55c561e82a1a_system_007.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00064_L__55c561e82a1a_system_007.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 14,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00038_L__7951539ad809_system_003_key_Chalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00038_L__7951539ad809_system_003_key_Chalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_006_key_Dhalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_006_key_Dhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 5,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00092_R__b22850d4c68c_system_011_key_Dhalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00092_R__b22850d4c68c_system_011_key_Dhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_006_key_Ehalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_006_key_Ehalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 7,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_L__1fc4515acc66_system_012_key_Ehalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_L__1fc4515acc66_system_012_key_Ehalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 18,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00038_L__7951539ad809_system_010_key_Fhalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00038_L__7951539ad809_system_010_key_Fhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 21,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_004_key_Fhalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_004_key_Fhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 19,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00037_R__ea25a8e3a0d0_system_007_key_Ghalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00037_R__ea25a8e3a0d0_system_007_key_Ghalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_002_key_Ghalfsharp.png",
+      "split": "test",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/test/the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_002_key_Ghalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 19,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00052_L__b8cc7b65900c_system_012_key_Ahalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00052_L__b8cc7b65900c_system_012_key_Ahalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 21,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00032_R__713c4cb387cc_system_006_key_Ahalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00032_R__713c4cb387cc_system_006_key_Ahalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 5,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00068_L__90db037f3979_system_012.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00068_L__90db037f3979_system_012.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 28,
+      "issues": [
+        {
+          "measure": "2",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "4",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "5",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "5",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "6",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00068_L__90db037f3979_system_001.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00068_L__90db037f3979_system_001.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00071_L__bbb32461a447_system_002.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00071_L__bbb32461a447_system_002.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 28,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00071_L__bbb32461a447_system_012.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00071_L__bbb32461a447_system_012.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 27,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_001_key_Bhalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_001_key_Bhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 22,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00042_R__99b252df633a_system_016_key_Bhalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00042_R__99b252df633a_system_016_key_Bhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 20,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00081_L__ce61e70c036a_system_005.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00081_L__ce61e70c036a_system_005.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 20,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00076_R__a13901ba225a_system_007.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00076_R__a13901ba225a_system_007.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00008_R__b8ad38566cff_system_009.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00008_R__b8ad38566cff_system_009.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 16,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00027_L__9c3406f50cf4_system_001.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00027_L__9c3406f50cf4_system_001.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 25,
+      "issues": [
+        {
+          "measure": "5",
+          "pitch": "B4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00067_L__e45f79229e88_system_010.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00067_L__e45f79229e88_system_010.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 25,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00073_L__6b8851f4f898_system_005.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00073_L__6b8851f4f898_system_005.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 20,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "B4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "B4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00034_R__e4c9f5de95ce_system_002.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00034_R__e4c9f5de95ce_system_002.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 18,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00034_R__e4c9f5de95ce_system_004.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00034_R__e4c9f5de95ce_system_004.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00075_L__58d707fd33a2_system_011.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00075_L__58d707fd33a2_system_011.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 37,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "F4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "B4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "F4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "F4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "F4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "G3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "4",
+          "pitch": "F4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "4",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00075_L__58d707fd33a2_system_007.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00075_L__58d707fd33a2_system_007.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 23,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "G4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00028_R__f3b981d76eaf_system_010_key_Chalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00028_R__f3b981d76eaf_system_010_key_Chalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 2,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00032_R__713c4cb387cc_system_019_key_Chalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00032_R__713c4cb387cc_system_019_key_Chalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00073_R__262afb1a1548_system_010_key_Dhalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00073_R__262afb1a1548_system_010_key_Dhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 15,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00028_R__f3b981d76eaf_system_010_key_Dhalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00028_R__f3b981d76eaf_system_010_key_Dhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 1,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00077_L__b27c4b89f0dd_system_005_key_Ehalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00077_L__b27c4b89f0dd_system_005_key_Ehalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 16,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00045_R__6314ac6a4797_system_010_key_Ehalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00045_R__6314ac6a4797_system_010_key_Ehalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00082_R__0a4ae6f7e632_system_010.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00082_R__0a4ae6f7e632_system_010.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 20,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_R__bbd527799f02_system_010.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_R__bbd527799f02_system_010.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 16,
+      "issues": [
+        {
+          "measure": "4",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_006.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_006.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 20,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_003.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_003.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 22,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "F5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "F5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "F5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "F5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "3",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "5",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "5",
+          "pitch": "F5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "5",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "5",
+          "pitch": "E5",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00032_R__713c4cb387cc_system_006_key_Fhalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00032_R__713c4cb387cc_system_006_key_Fhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 5,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00052_L__b8cc7b65900c_system_006_key_Fhalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00052_L__b8cc7b65900c_system_006_key_Fhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 11,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00030_L__b9a96e91b61e_system_004_key_Ghalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00030_L__b9a96e91b61e_system_004_key_Ghalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 0,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_001_key_Ghalfsharp.png",
+      "split": "train",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/train/the-collection-of-classical-music-in-the-arab-world-00079_L__bea26ba34bb1_system_001_key_Ghalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Ahalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Ahalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 29,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_003_key_Ahalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_003_key_Ahalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_R__49c9c1239ad5_system_003.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_R__49c9c1239ad5_system_003.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 22,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_R__49c9c1239ad5_system_011.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_R__49c9c1239ad5_system_011.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 31,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00084_R__9c76f03ab09c_system_007_key_Bhalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00084_R__9c76f03ab09c_system_007_key_Bhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 16,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_003_key_Bhalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_003_key_Bhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00089_R__9818f9bf540c_system_009.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00089_R__9818f9bf540c_system_009.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 25,
+      "issues": [
+        {
+          "measure": "2",
+          "pitch": "B3",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_R__f865010c006d_system_011.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_R__f865010c006d_system_011.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 15,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00084_L__95281feb4eb0_system_001.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00084_L__95281feb4eb0_system_001.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 25,
+      "issues": [
+        {
+          "measure": "3",
+          "pitch": "B4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Chalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Chalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 24,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Chalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Chalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Dhalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Dhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 24,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Dhalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Dhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 23,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Ehalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Ehalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 22,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Ehalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Ehalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 19,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_R__49c9c1239ad5_system_002.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_R__49c9c1239ad5_system_002.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 25,
+      "issues": [
+        {
+          "measure": "1",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "1",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        },
+        {
+          "measure": "2",
+          "pitch": "E4",
+          "xml_alter": 0.0,
+          "key_or_measure_expected": -0.44
+        }
+      ]
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Fhalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Fhalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Ghalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_005_key_Ghalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 26,
+      "issues": []
+    },
+    {
+      "image": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Ghalfsharp.png",
+      "split": "validation",
+      "label": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2/validation/the-collection-of-classical-music-in-the-arab-world-00085_L__5499c34c6284_system_011_key_Ghalfsharp.musicxml",
+      "token_roundtrip_equal": true,
+      "key_context_checks": 19,
+      "issues": []
+    }
+  ]
+}

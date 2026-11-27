@@ -1,0 +1,5 @@
+# Report authoring only; separate from the recognition/training environment.
+reportlab>=4,<6
+python-docx>=1.2,<2
+Pillow>=12.1.1,<13
+matplotlib>=3.10,<4

@@ -1,0 +1,153 @@
+{
+  "per_reference_signature": {
+    "keySignature_-3": {
+      "staffs": 45,
+      "exact": 45
+    },
+    "keySignature_-2": {
+      "staffs": 22,
+      "exact": 22
+    },
+    "keySignature_0": {
+      "staffs": 21,
+      "exact": 21
+    },
+    "keySignature_-1": {
+      "staffs": 40,
+      "exact": 40
+    },
+    "keySignature_Bb_Ehb": {
+      "staffs": 11,
+      "exact": 0
+    },
+    "keySignature_Bhb_Ehb": {
+      "staffs": 88,
+      "exact": 59
+    },
+    "keySignature_Bhb_Ehb_Ab": {
+      "staffs": 3,
+      "exact": 0
+    },
+    "keySignature_Bhb": {
+      "staffs": 27,
+      "exact": 0
+    },
+    "keySignature_1": {
+      "staffs": 15,
+      "exact": 15
+    },
+    "keySignature_Bhb_Ehb | keySignature_Bhb_Ehb": {
+      "staffs": 1,
+      "exact": 0
+    },
+    "keySignature_Bhb_Ehb | keySignature_Bhb": {
+      "staffs": 1,
+      "exact": 0
+    },
+    "keySignature_-2 | keySignature_0": {
+      "staffs": 1,
+      "exact": 1
+    },
+    "keySignature_Ch#": {
+      "staffs": 1,
+      "exact": 1
+    },
+    "keySignature_Dh#": {
+      "staffs": 3,
+      "exact": 0
+    },
+    "keySignature_Eh#": {
+      "staffs": 3,
+      "exact": 1
+    },
+    "keySignature_Fh#": {
+      "staffs": 3,
+      "exact": 0
+    },
+    "keySignature_Gh#": {
+      "staffs": 3,
+      "exact": 0
+    },
+    "keySignature_Ah#": {
+      "staffs": 3,
+      "exact": 3
+    },
+    "keySignature_Bh#": {
+      "staffs": 1,
+      "exact": 0
+    }
+  },
+  "confusions": [
+    {
+      "reference": "keySignature_Bhb_Ehb",
+      "predicted": "keySignature_-2",
+      "staffs": 29
+    },
+    {
+      "reference": "keySignature_Bhb",
+      "predicted": "keySignature_-1",
+      "staffs": 27
+    },
+    {
+      "reference": "keySignature_Bb_Ehb",
+      "predicted": "keySignature_-2",
+      "staffs": 10
+    },
+    {
+      "reference": "keySignature_Bhb_Ehb_Ab",
+      "predicted": "keySignature_-3",
+      "staffs": 3
+    },
+    {
+      "reference": "keySignature_Fh#",
+      "predicted": "keySignature_1",
+      "staffs": 3
+    },
+    {
+      "reference": "keySignature_Dh#",
+      "predicted": "keySignature_1",
+      "staffs": 2
+    },
+    {
+      "reference": "keySignature_Eh#",
+      "predicted": "keySignature_1",
+      "staffs": 2
+    },
+    {
+      "reference": "keySignature_Gh#",
+      "predicted": "keySignature_1",
+      "staffs": 2
+    },
+    {
+      "reference": "keySignature_Bb_Ehb",
+      "predicted": "keySignature_Bhb_Ehb",
+      "staffs": 1
+    },
+    {
+      "reference": "keySignature_Bhb_Ehb | keySignature_Bhb_Ehb",
+      "predicted": "keySignature_Bhb_Ehb | keySignature_-2",
+      "staffs": 1
+    },
+    {
+      "reference": "keySignature_Bhb_Ehb | keySignature_Bhb",
+      "predicted": "keySignature_Bhb_Ehb | keySignature_-1",
+      "staffs": 1
+    },
+    {
+      "reference": "keySignature_Dh#",
+      "predicted": "keySignature_Ch#",
+      "staffs": 1
+    },
+    {
+      "reference": "keySignature_Gh#",
+      "predicted": "keySignature_Eh#",
+      "staffs": 1
+    },
+    {
+      "reference": "keySignature_Bh#",
+      "predicted": "keySignature_Ah#",
+      "staffs": 1
+    }
+  ],
+  "invalid_key_symbol_staffs": 0
+}

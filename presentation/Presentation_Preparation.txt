@@ -1,0 +1,92 @@
+PRESENTATION PREPARATION — EXPERIMENT 4
+28 November 2026
+
+START HERE
+Read Experiment_4_Report.pdf. Open the two model/reference comparisons in the
+"full example" folder. The editable report is Experiment_4_Report.docx.
+
+THE PROJECT IN ONE MINUTE
+We adapted HOMR's single-staff recognition network to Arabic half-flat and
+half-sharp notes and 16 supported microtonal key-signature patterns. Earlier
+training missed half-flats, over-predicted half-sharps and struggled with keys.
+We continued the saved experiment-3 model, added clean labelled variants and
+allowed a limited part of the image encoder and decoder to adapt. We did not
+restart from original pretrained weights and did not retrain page segmentation.
+
+DATASET — CLEAN IMAGES ONLY
+                         Train       Validation       Test       Total
+Staff images              4,387          718          1,144       6,249
+Images with HF notes      3,335          482            968       4,785
+Images with HS notes      3,905          622          1,032       5,559
+Images with HF keys       1,700          250            500       2,450
+Images with HS keys       1,700          250            500       2,450
+HF note occurrences      11,560        1,871          3,463      16,894
+HS note occurrences      11,226        1,790          3,153      16,169
+HF = half-flat; HS = half-sharp. Image-category columns overlap.
+1,893 previous images retained; 4,356 generated additions; 158 originals
+re-rendered with explicit cancellations while preserving recorded pitches.
+All variants stay in their parent's original split. No page or exact image
+crosses splits. Variants reuse melodies; they are not independent new music.
+
+WHAT THE NETWORK DOES
+The ConvNeXt CNN encoder turns pixels into visual numerical features. Token
+embeddings separately turn preceding symbol IDs into numerical context. The
+8-block transformer decoder combines both streams: self-attention uses earlier
+symbols, cross-attention reads the image features, and feed-forward layers
+transform that information. Output heads choose symbol fields. A key pattern
+uses the rhythm pathway; a note accidental uses the accidental pathway.
+Training uses reference preceding symbols; inference feeds back predictions.
+
+WHAT WE UNFROZE AND WHY
+Last active encoder block: encoder.model.stages.2.blocks.8.
+Why this one? It directly supplies late visual features; later stage 3 is unused.
+Last 2 decoder blocks: blocks 6 and 7, including self/cross attention and MLPs.
+Also: accidental/rhythm embeddings and output heads.
+13,039,644 of 74,970,773 parameters trainable (17.39%). Earlier features stay
+fixed to limit change on a source-related dataset. LRs: encoder 0.000002;
+decoder 0.00001; heads/embeddings 0.0001. Batch 4; max 25 epochs; patience 5.
+Stopped at epoch 24; selected epoch 19 using validation only.
+
+MAIN TEST RESULTS — SAME EXPANDED REFERENCES FOR BOTH MODELS
+Complete-note recall: 81.08% -> 98.63%.
+Half-flat recall / precision: 97.43% / 97.12%.
+Half-sharp recall / precision: 98.57% / 96.37%.
+Half-flat keys: 483/500 = 96.60%.
+Half-sharp keys: 478/500 = 95.60%.
+All microtonal keys: 961/1000 = 96.10%.
+Recall: of the true targets, how many were found?
+Precision: of the predictions of that class, how many counted as correct?
+A complete note needs correct duration, pitch and accidental. A correct key
+means the complete key token sequence matches, not that all later notes match.
+
+QUESTIONS TO EXPECT
+Why single staves? They match the recogniser's input; segmentation is separate.
+Why freeze earlier? Preserve pretrained knowledge and limit adjustable weights
+on a smaller dataset. It was a sensible baseline, not a proven optimum.
+Why unfreeze now? Similar shapes and key/context integration may need internal
+adaptation. More balanced coverage and small learning rates support a cautious
+final continuation. Freezing is not proven to be the sole source of past errors.
+Why not all layers? Limit the scope of change and monitor ordinary-note skill.
+Is retraining leakage? Reusing training data is normal; test data did not update
+weights. However, prior test observations influenced design, so the final test
+is exploratory rather than a fresh independent confirmation.
+Did unfreezing cause the gain? We cannot isolate that: data, reference repairs,
+extra training and trainable layers changed together. One run, one seed.
+
+LIMITS TO STATE CLEARLY
+Clean rendered benchmark, not proven real-scan accuracy. Composition boundaries
+are unverified. Generated variants share source music. Only 16 predefined whole
+key patterns are supported. Selected successful examples do not replace the
+aggregate metrics. Remaining ordinary/microtonal confusions are in the report.
+The exporter uses -0.44/slash-flat for half-flat keys and -0.5 for standalone
+half-flat notes; categorical token accuracy does not certify tuning in cents.
+
+EVIDENCE TO OPEN
+exp 4/results_summary.json — all paired results.
+exp 4/final_test/trained_model.json and .csv — final test predictions.
+exp 4/final_test/original_model.json — EXPERIMENT 3 baseline, not pretrained.
+exp 4/final_test/duration_audit.json — sign correct but duration wrong checks.
+exp 4/final_test/source_vs_generated.json — source versus variant results.
+full example/ — actual model XMLs, references, input images, MuseScore renders.
+presentation/Dataset_Notes_For_Later.md — accumulated decisions and statistics.
+reproducibility/ — source overrides, dataset provenance and split inventories.

@@ -1,0 +1,211 @@
+{
+  "targets_images_per_category": {
+    "train": 1700,
+    "validation": 250,
+    "test": 500
+  },
+  "splits": {
+    "train": {
+      "images": 4387,
+      "half_flat_note_images": 3335,
+      "half_sharp_note_images": 3905,
+      "half_flat_key_images": 1700,
+      "half_sharp_key_images": 1700,
+      "half_flat_notes": 11560,
+      "half_sharp_notes": 11226,
+      "key_signature_occurrences": {
+        "keySignature_-4": 186,
+        "keySignature_-3": 246,
+        "keySignature_-2": 350,
+        "keySignature_-5": 6,
+        "keySignature_0": 67,
+        "keySignature_-1": 88,
+        "keySignature_Bhb_Eb": 189,
+        "keySignature_Bhb": 189,
+        "keySignature_-7": 3,
+        "keySignature_3": 1,
+        "keySignature_Bhb_Ehb_Ab": 189,
+        "keySignature_2": 4,
+        "keySignature_Bb_Ehb": 190,
+        "keySignature_1": 52,
+        "keySignature_Bhb_Ehb": 189,
+        "keySignature_Bb_Ehb_Ab": 189,
+        "keySignature_Ehb": 189,
+        "keySignature_Bhb_Ghb_Fhb": 189,
+        "keySignature_Ehb_Fhb": 189,
+        "keySignature_Ch#": 243,
+        "keySignature_Dh#": 243,
+        "keySignature_Eh#": 243,
+        "keySignature_Fh#": 243,
+        "keySignature_Gh#": 242,
+        "keySignature_Ah#": 243,
+        "keySignature_Bh#": 243
+      },
+      "generated_images": 3069,
+      "repaired_original_images": 83
+    },
+    "validation": {
+      "images": 718,
+      "half_flat_note_images": 482,
+      "half_sharp_note_images": 622,
+      "half_flat_key_images": 250,
+      "half_sharp_key_images": 250,
+      "half_flat_notes": 1871,
+      "half_sharp_notes": 1790,
+      "key_signature_occurrences": {
+        "keySignature_-3": 106,
+        "keySignature_-2": 49,
+        "keySignature_-1": 14,
+        "keySignature_0": 25,
+        "keySignature_2": 1,
+        "keySignature_Bhb_Ehb": 38,
+        "keySignature_1": 24,
+        "keySignature_Bb_Ehb": 27,
+        "keySignature_Ehb": 26,
+        "keySignature_Bhb": 27,
+        "keySignature_Ch#": 36,
+        "keySignature_Dh#": 36,
+        "keySignature_Eh#": 36,
+        "keySignature_Fh#": 35,
+        "keySignature_Gh#": 35,
+        "keySignature_Ah#": 36,
+        "keySignature_Bh#": 36,
+        "keySignature_Bb_Ehb_Ab": 27,
+        "keySignature_Bhb_Eb": 27,
+        "keySignature_Bhb_Ehb_Ab": 26,
+        "keySignature_Bhb_Ghb_Fhb": 26,
+        "keySignature_Ehb_Fhb": 26
+      },
+      "generated_images": 435,
+      "repaired_original_images": 22
+    },
+    "test": {
+      "images": 1144,
+      "half_flat_note_images": 968,
+      "half_sharp_note_images": 1032,
+      "half_flat_key_images": 500,
+      "half_sharp_key_images": 500,
+      "half_flat_notes": 3463,
+      "half_sharp_notes": 3153,
+      "key_signature_occurrences": {
+        "keySignature_-3": 45,
+        "keySignature_-2": 23,
+        "keySignature_0": 22,
+        "keySignature_-1": 40,
+        "keySignature_Bb_Ehb": 52,
+        "keySignature_Bhb_Ehb": 91,
+        "keySignature_Bhb_Ehb_Ab": 51,
+        "keySignature_Bhb": 52,
+        "keySignature_1": 15,
+        "keySignature_Ch#": 72,
+        "keySignature_Dh#": 71,
+        "keySignature_Eh#": 71,
+        "keySignature_Fh#": 71,
+        "keySignature_Gh#": 71,
+        "keySignature_Ah#": 72,
+        "keySignature_Bh#": 72,
+        "keySignature_Bb_Ehb_Ab": 52,
+        "keySignature_Bhb_Eb": 51,
+        "keySignature_Bhb_Ghb_Fhb": 51,
+        "keySignature_Ehb": 51,
+        "keySignature_Ehb_Fhb": 51
+      },
+      "generated_images": 852,
+      "repaired_original_images": 53
+    }
+  },
+  "original_source_splits_preserved": true,
+  "source_composition_independence_verified": false,
+  "generated_variants_are_independent_sources": false,
+  "clean_images_only": true,
+  "within_split_duplicate_originals_retained": [
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00044_R__180826d3dbb1_system_007",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00048_R__40eacd5c03fa_system_005",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00048_R__40eacd5c03fa_system_006",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00050_R__3aa1a04cf8b7_system_006",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00067_R__bff11ca4543f_system_007",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00067_R__bff11ca4543f_system_008",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_007",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_008",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_009",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_010",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00072_R__141d39a00a31_system_012",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00074_L__ecb91b911831_system_012",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00076_R__a13901ba225a_system_008",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00078_L__7337181d107a_system_001",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00078_R__536d5165d09c_system_009",
+      "generated": false
+    },
+    {
+      "split": "train",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00078_R__536d5165d09c_system_010",
+      "generated": false
+    },
+    {
+      "split": "test",
+      "id": "the-collection-of-classical-music-in-the-arab-world-00092_R__b22850d4c68c_system_008",
+      "generated": false
+    }
+  ],
+  "source_page_overlap": 0,
+  "total_images": 6249,
+  "cross_split_identical_images": 0
+}

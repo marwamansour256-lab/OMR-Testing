@@ -1,0 +1,23 @@
+{
+  "checkpoint": "/home/marwa/Documents/OMR-Testing/OMR-Testing/homr_source/training/architecture/transformer/pytorch_model_396-f6feedb42ff90087d898b0941a55d040fa6b2903.pth",
+  "lift_vocab": {
+    ".": 0,
+    "_": 1,
+    "#": 2,
+    "##": 3,
+    "N": 4,
+    "b": 5,
+    "bb": 6,
+    "hb": 7,
+    "h#": 8
+  },
+  "train_index": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large/train.txt",
+  "validation_index": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large/validation.txt",
+  "train_samples": 1070,
+  "validation_samples": 137,
+  "epochs": 60,
+  "learning_rate": 0.001,
+  "batch_size": 4,
+  "early_stopping_patience": 10,
+  "trainable": "decoder.net.lift_emb + decoder.net.to_logits_lift (encoder/decoder frozen)"
+}

@@ -1,0 +1,23 @@
+{
+  "files": {
+    "Experiment_4_Report.pdf": {
+      "bytes": 799418,
+      "sha256": "11998b0f9f7dbfcd51d341976f7c87c78d855593b0ab880b602ef9a7328e681e"
+    },
+    "Experiment_4_Report.docx": {
+      "bytes": 639074,
+      "sha256": "63f43307fbfd83db92f5f00a58e2aef0beec237bbfd978b41793e78152860cf5"
+    },
+    "Presentation_Preparation.txt": {
+      "bytes": 5484,
+      "sha256": "6ce94757588f6dc646e1e4af4d2ee6210f9c789469afdf1907cb61f3fd40a0c7"
+    }
+  },
+  "pdf_pages": 22,
+  "docx_embedded_images": 44,
+  "key_statistics_verified": true,
+  "representative_pdf_pages_visually_reviewed": true,
+  "all_six_result_pairs_validated": true,
+  "selected_checkpoint_epoch": 19,
+  "two_actual_model_xmls_opened_and_rendered_in_musescore": true
+}

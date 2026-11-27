@@ -1,0 +1,73 @@
+{
+  "decoder_blocks": [
+    6,
+    7
+  ],
+  "decoder_sublayers": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "encoder_block": "encoder.model.stages.2.blocks.8",
+  "reason_encoder": "Last residual block of the final feature stage actually used by the encoder; permits limited visual adaptation without changing the early backbone.",
+  "reason_decoder": "Final two complete self-attention/cross-attention/feed-forward groups can adapt integration of image evidence with musical sequence context.",
+  "parameters": {
+    "total": 74970773,
+    "trainable": 13039644
+  },
+  "trainable_names": [
+    "encoder.model.stages.2.blocks.8.gamma",
+    "encoder.model.stages.2.blocks.8.conv_dw.weight",
+    "encoder.model.stages.2.blocks.8.conv_dw.bias",
+    "encoder.model.stages.2.blocks.8.norm.weight",
+    "encoder.model.stages.2.blocks.8.norm.bias",
+    "encoder.model.stages.2.blocks.8.mlp.fc1.weight",
+    "encoder.model.stages.2.blocks.8.mlp.fc1.bias",
+    "encoder.model.stages.2.blocks.8.mlp.fc2.weight",
+    "encoder.model.stages.2.blocks.8.mlp.fc2.bias",
+    "decoder.net.lift_emb.emb.weight",
+    "decoder.net.rhythm_emb.emb.weight",
+    "decoder.net.attn_layers.layers.18.0.0.gamma",
+    "decoder.net.attn_layers.layers.18.1.to_q.weight",
+    "decoder.net.attn_layers.layers.18.1.to_k.weight",
+    "decoder.net.attn_layers.layers.18.1.to_v.weight",
+    "decoder.net.attn_layers.layers.18.1.to_out.0.weight",
+    "decoder.net.attn_layers.layers.19.0.0.gamma",
+    "decoder.net.attn_layers.layers.19.1.to_q.weight",
+    "decoder.net.attn_layers.layers.19.1.to_k.weight",
+    "decoder.net.attn_layers.layers.19.1.to_v.weight",
+    "decoder.net.attn_layers.layers.19.1.to_out.0.weight",
+    "decoder.net.attn_layers.layers.20.0.0.gamma",
+    "decoder.net.attn_layers.layers.20.1.ff.0.proj.weight",
+    "decoder.net.attn_layers.layers.20.1.ff.0.proj.bias",
+    "decoder.net.attn_layers.layers.20.1.ff.2.weight",
+    "decoder.net.attn_layers.layers.20.1.ff.2.bias",
+    "decoder.net.attn_layers.layers.21.0.0.gamma",
+    "decoder.net.attn_layers.layers.21.1.to_q.weight",
+    "decoder.net.attn_layers.layers.21.1.to_k.weight",
+    "decoder.net.attn_layers.layers.21.1.to_v.weight",
+    "decoder.net.attn_layers.layers.21.1.to_out.0.weight",
+    "decoder.net.attn_layers.layers.22.0.0.gamma",
+    "decoder.net.attn_layers.layers.22.1.to_q.weight",
+    "decoder.net.attn_layers.layers.22.1.to_k.weight",
+    "decoder.net.attn_layers.layers.22.1.to_v.weight",
+    "decoder.net.attn_layers.layers.22.1.to_out.0.weight",
+    "decoder.net.attn_layers.layers.23.0.0.gamma",
+    "decoder.net.attn_layers.layers.23.1.ff.0.proj.weight",
+    "decoder.net.attn_layers.layers.23.1.ff.0.proj.bias",
+    "decoder.net.attn_layers.layers.23.1.ff.2.weight",
+    "decoder.net.attn_layers.layers.23.1.ff.2.bias",
+    "decoder.net.to_logits_lift.weight",
+    "decoder.net.to_logits_lift.bias",
+    "decoder.net.to_logits_rhythm.weight",
+    "decoder.net.to_logits_rhythm.bias"
+  ],
+  "learning_rates": {
+    "heads": 0.0001,
+    "decoder": 1e-05,
+    "encoder": 2e-06
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "status": "complete",
+  "dataset": "/home/marwa/Documents/OMR-Testing/OMR-Testing/staff_dataset_arabic_large_2",
+  "data_summary": {
+    "seed": 833,
+    "rule": "blocks of 12 source-book pages; training pages adjacent to held-out pages buffered",
+    "composition_boundaries_verified": false,
+    "source_eligible_staffs": 1857,
+    "original_exclusions_retained": 75,
+    "preparation_failures": [
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00016_R__c85f6ad5c156_system_005",
+        "reason": "ledger-line limit exceeded"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00027_R__165c423f3641_system_006",
+        "reason": "ledger-line limit exceeded"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00063_R__e072504d230b_system_001",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00063_R__e072504d230b_system_005",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00068_L__90db037f3979_system_007",
+        "reason": "ledger-line limit exceeded"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00071_R__79f02c05dccb_system_005",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00074_R__d7362c6d483a_system_001",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00075_L__58d707fd33a2_system_004",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00075_R__90e741414647_system_007",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00075_R__90e741414647_system_008",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00088_L__b1826ee5fc8b_system_014",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00087_L__261ebdb6d285_system_003_key_Fhalfsharp",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_002_key_Chalfsharp",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00039_R__736836e76771_system_004_key_Bhalfsharp",
+        "reason": "microtonal pitch/class sequence disagrees with XML"
+      }
+    ],
+    "block_assignments": {
+      "15": "test",
+      "6": "test",
+      "10": "test",
+      "14": "validation",
+      "9": "validation",
+      "3": "train",
+      "12": "train",
+      "4": "train",
+      "13": "train",
+      "7": "train",
+      "5": "train",
+      "11": "train",
+      "2": "train",
+      "0": "train",
+      "1": "train",
+      "8": "train"
+    },
+    "synthetic_half_sharp_key_staffs": 80,
+    "renderer_exit_code": 0,
+    "splits": {
+      "train": {
+        "staffs": 1318,
+        "half_flat_notes": 1129,
+        "half_sharp_notes": 1669,
+        "recovered_half_flat_key_staffs": 281,
+        "key_signatures": {
+          "keySignature_-4": 186,
+          "keySignature_-3": 246,
+          "keySignature_-2": 350,
+          "keySignature_-5": 6,
+          "keySignature_0": 67,
+          "keySignature_-1": 88,
+          "keySignature_Bhb_Eb": 28,
+          "keySignature_Bhb": 20,
+          "keySignature_-7": 3,
+          "keySignature_3": 1,
+          "keySignature_Bhb_Ehb_Ab": 7,
+          "keySignature_2": 4,
+          "keySignature_Bb_Ehb": 37,
+          "keySignature_1": 52,
+          "keySignature_Bhb_Ehb": 146,
+          "keySignature_Bb_Ehb_Ab": 14,
+          "keySignature_Ehb": 17,
+          "keySignature_Bhb_Ghb_Fhb": 2,
+          "keySignature_Ehb_Fhb": 12,
+          "keySignature_Ch#": 6,
+          "keySignature_Dh#": 8,
+          "keySignature_Eh#": 7,
+          "keySignature_Fh#": 7,
+          "keySignature_Gh#": 8,
+          "keySignature_Ah#": 8,
+          "keySignature_Bh#": 6
+        }
+      },
+      "validation": {
+        "staffs": 283,
+        "half_flat_notes": 225,
+        "half_sharp_notes": 355,
+        "recovered_half_flat_key_staffs": 52,
+        "key_signatures": {
+          "keySignature_-3": 106,
+          "keySignature_-2": 49,
+          "keySignature_-1": 14,
+          "keySignature_0": 25,
+          "keySignature_2": 1,
+          "keySignature_Bhb_Ehb": 38,
+          "keySignature_1": 24,
+          "keySignature_Bb_Ehb": 12,
+          "keySignature_Ehb": 1,
+          "keySignature_Bhb": 1,
+          "keySignature_Ch#": 2,
+          "keySignature_Dh#": 2,
+          "keySignature_Eh#": 2,
+          "keySignature_Fh#": 1,
+          "keySignature_Gh#": 2,
+          "keySignature_Ah#": 2,
+          "keySignature_Bh#": 2
+        }
+      },
+      "test": {
+        "staffs": 292,
+        "half_flat_notes": 546,
+        "half_sharp_notes": 391,
+        "recovered_half_flat_key_staffs": 131,
+        "key_signatures": {
+          "keySignature_-3": 45,
+          "keySignature_-2": 23,
+          "keySignature_0": 22,
+          "keySignature_-1": 40,
+          "keySignature_Bb_Ehb": 11,
+          "keySignature_Bhb_Ehb": 91,
+          "keySignature_Bhb_Ehb_Ab": 3,
+          "keySignature_Bhb": 28,
+          "keySignature_1": 15,
+          "keySignature_Ch#": 1,
+          "keySignature_Dh#": 3,
+          "keySignature_Eh#": 3,
+          "keySignature_Fh#": 3,
+          "keySignature_Gh#": 3,
+          "keySignature_Ah#": 3,
+          "keySignature_Bh#": 1
+        }
+      }
+    },
+    "buffer_staffs": 38,
+    "heldout_duplicates_removed": [
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00037_R__ea25a8e3a0d0_system_003",
+        "split": "test",
+        "reason": "identical image in train"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00037_R__ea25a8e3a0d0_system_012",
+        "split": "test",
+        "reason": "identical image in train"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00055_R__87ed177464c3_system_005",
+        "split": "validation",
+        "reason": "identical image in train"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00037_R__ea25a8e3a0d0_system_006",
+        "split": "test",
+        "reason": "identical image in train"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00055_R__87ed177464c3_system_008",
+        "split": "validation",
+        "reason": "identical image in train"
+      },
+      {
+        "id": "the-collection-of-classical-music-in-the-arab-world-00055_R__87ed177464c3_system_012",
+        "split": "validation",
+        "reason": "identical image in train"
+      }
+    ],
+    "cross_split_identical_images": 0
+  },
+  "initialization": "Original pretrained checkpoint 396, to avoid experiment-2 training data contaminating the new test split",
+  "trainable": "Accidental and rhythm embeddings/output heads; encoder and transformer attention frozen",
+  "microtonal_keys": true,
+  "current_evaluation": null,
+  "completed_at": "2026-11-24T11:41:12.901042+00:00",
+  "results_summary": "results_summary.json"
+}
