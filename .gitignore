@@ -53,3 +53,14 @@ exp 4/run/checkpoints/
 exp 4/run/logs/
 experiment 2/run/checkpoints/
 experiment 2/run/logs/
+
+# Local slides, written reports, and presentation previews
+presentation/*.pptx
+presentation/*.pdf
+presentation/*.docx
+presentation/*.zip
+presentation/preview/
+presentation/Slide_Overview.jpg
+presentation/Speaker_Notes.md
+presentation/Presentation_Preparation.txt
+presentation/START_HERE.txt

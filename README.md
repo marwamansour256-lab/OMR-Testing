@@ -1,5 +1,13 @@
 # Arabic OMR dataset preparation
 
+## For assessment
+
+- Review the [evaluation results](exp%204/results_summary.json), [experiment documentation](exp%204/README.md), and [model/reference examples](exp%204/musescore_examples/).
+- Source code, experiment settings, dataset provenance, HOMR modifications, and the small paired `staff_dataset/` sample are included in this repository.
+- Download the [final trained model](https://github.com/marwamansour256-lab/OMR-Testing/releases/tag/final-model-v1) if needed. Save `experiment-4-best-model.pth` as `exp 4/run/best_model.pth`; setup instructions and a checksum are provided with the release.
+
+Full image datasets, raw scans, and intermediate training checkpoints are excluded. Reviewing the supplied results and examples does not require them; rerunning training or full-dataset evaluation requires the separate datasets and software setup.
+
 Turn MusicXML files into paired score images and reference XML, with a clean baseline and independent distortions. Its input is the MusicXML that homr produces from the book pages (`split_pages.py`, then `run_homr.py`).
 
 ## What you get
@@ -228,10 +236,10 @@ Requirements specify compatible ranges, while `TESTED_ENVIRONMENT.json` records 
 
 ## Final Arabic microtonal recognition experiments
 
-Completed experiment records are in `experiment 2/`, `exp 3/` and `exp 4/`. The final report is [Experiment 4](presentation/Experiment_4_Report.pdf), with an [editable Word version](presentation/Experiment_4_Report.docx). [Full MuseScore examples](full%20example/) contain actual predicted and reference XMLs plus matching images.
+Completed experiment records are in `experiment 2/`, `exp 3/` and `exp 4/`. [Full MuseScore examples](full%20example/) contain actual predicted and reference XMLs plus matching images.
 
-Experiment 4 continues the saved experiment-3 model, expands to 6,249 clean staff images and selectively updates the final active ConvNeXt block, last two transformer decoder blocks, and rhythm/accidental pathways. The fixed source split contains 4,387 training, 718 validation and 1,144 testing images. Its comparison baseline is experiment 3, despite the retained `final_test/original_model.json` filename. See `exp 4/results_summary.json` for all paired results and the report for limitations.
+Experiment 4 continues the saved experiment-3 model, expands to 6,249 clean staff images and selectively updates the final active ConvNeXt block, last two transformer decoder blocks, and rhythm/accidental pathways. The fixed source split contains 4,387 training, 718 validation and 1,144 testing images. Its comparison baseline is experiment 3, despite the retained `final_test/original_model.json` filename. See `exp 4/results_summary.json` for all paired results and `exp 4/README.md` for experimental limitations.
 
-Large image datasets and model binaries remain local. Knowledge, raw JSON/CSV results, references for illustrated examples, audits, configuration and preparation scripts are versioned. Dataset counts, ancestry and portable split lists are copied under `reproducibility/`; modified files from the ignored upstream HOMR clone are preserved in `reproducibility/homr_overrides/` with its exact upstream commit. These records do not include the original source scans or model binaries.
+Large image datasets and intermediate checkpoints remain local; the final trained model is available in the linked GitHub release. Knowledge, raw JSON/CSV results, references for illustrated examples, audits, configuration and preparation scripts are versioned. Dataset counts, ancestry and portable split lists are copied under `reproducibility/`; modified files from the ignored upstream HOMR clone are preserved in `reproducibility/homr_overrides/` with its exact upstream commit. These records do not include the original source scans or model binaries.
 
-To rebuild the final report after installing `requirements-report.txt`, run `python presentation/build_experiment_4_report.py` from the repository root. The report generator reads saved results and performs no training.
+Slides and written reports are kept locally and excluded from the current submission. To rebuild the final report locally after installing `requirements-report.txt`, run `python presentation/build_experiment_4_report.py` from the repository root. The report generator reads saved results and performs no training.
