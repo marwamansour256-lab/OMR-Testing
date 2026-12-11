@@ -21,8 +21,8 @@ predictions_arabic/
 predictions_arabic_run.log
 evaluation/
 
-# homr source code (separate git repo, cloned from github.com/liebharc/homr at v0.7.0)
-homr_source/
+# Preserve local upstream Git metadata; source files are bundled in the parent repository.
+homr_source/.git/
 
 # Local credentials and machine-specific settings
 .env

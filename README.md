@@ -53,11 +53,7 @@ The full `dataset_arabic/`, raw scans, full-page images, generated predictions, 
 
 The split lists in `staff_dataset/*.txt` use paths relative to the repository root. Run commands from that root. These are example crops, not the full augmented dataset; their labels originate from the OMR/rendering pipeline and are not independently verified ground truth.
 
-The upstream `homr_source/` checkout is also excluded. To obtain it:
-
-```sh
-git clone --branch v0.7.0 https://github.com/liebharc/homr.git homr_source
-```
+The complete modified HOMR source is included in [`homr_source/`](homr_source/). It already contains the half-flat, half-sharp, and microtonal key-signature changes used by the final model; no separate clone or manual override copying is required. See [source provenance and modifications](homr_source/OMR_MODIFICATIONS.md) and the [final-model test instructions](RUN_FINAL_MODEL.md).
 
 ## 1. Install
 
@@ -241,6 +237,6 @@ Completed experiment records are in `experiment 2/`, `exp 3/` and `exp 4/`. [Ful
 
 Experiment 4 continues the saved experiment-3 model, expands to 6,249 clean staff images and selectively updates the final active ConvNeXt block, last two transformer decoder blocks, and rhythm/accidental pathways. The fixed source split contains 4,387 training, 718 validation and 1,144 testing images. Its comparison baseline is experiment 3, despite the retained `final_test/original_model.json` filename. See `exp 4/results_summary.json` for all paired results and `exp 4/README.md` for experimental limitations.
 
-The final staff dataset and trained model are available in the linked GitHub releases. Earlier large image datasets and intermediate checkpoints remain local. Knowledge, raw JSON/CSV results, references for illustrated examples, audits, configuration and preparation scripts are versioned. Dataset counts, ancestry and portable split lists are copied under `reproducibility/`; modified files from the ignored upstream HOMR clone are preserved in `reproducibility/homr_overrides/` with its exact upstream commit. These records do not include the original source scans or model binaries.
+The final staff dataset and trained model are available in the linked GitHub releases. Earlier large image datasets and intermediate checkpoints remain local. Knowledge, raw JSON/CSV results, references for illustrated examples, audits, configuration and preparation scripts are versioned. Dataset counts, ancestry and portable split lists are copied under `reproducibility/`; the complete modified HOMR source is bundled under `homr_source/`, with a separate modification snapshot in `reproducibility/homr_overrides/` and the exact upstream commit recorded. These records do not include the original source scans or model binaries.
 
 Slides and written reports are kept locally and excluded from the current submission. To rebuild the final report locally after installing `requirements-report.txt`, run `python presentation/build_experiment_4_report.py` from the repository root. The report generator reads saved results and performs no training.
